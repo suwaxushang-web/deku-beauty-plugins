@@ -1,0 +1,46 @@
+<!doctype html><meta charset="utf-8"><style>
+body{margin:0;width:1600px;font-family:"Noto Sans CJK SC",sans-serif;background:#fff;color:#1a1a1a}
+.wrap{padding:28px 32px}
+h1{margin:0 0 4px;font-size:34px}.sub{color:#555;font-size:17px;margin-bottom:18px}
+.top{display:flex;gap:16px;margin-bottom:18px}
+.trig{background:#C8F33D;border-radius:14px;padding:14px 20px;font-size:22px;font-weight:700;min-width:260px;display:flex;align-items:center}
+.pre{flex:1;background:#f3f6ee;border:2px solid #b9d36a;border-radius:14px;padding:10px 18px;font-size:16px;line-height:1.6}
+.row{display:flex;gap:12px;align-items:stretch}
+.ph{flex:1;border-radius:14px;border:2px solid #333;background:#fafafa;padding:0 0 12px;font-size:15.5px;line-height:1.55}
+.ph h2{margin:0;padding:10px 14px;font-size:21px;border-radius:12px 12px 0 0;background:#1f2b16;color:#C8F33D}
+.ph ul{margin:8px 0 0;padding:0 14px 0 30px}.ph li{margin:3px 0}
+.arrow{display:flex;align-items:center;font-size:34px;color:#7a9a1a;font-weight:900}
+.hm{display:inline-block;background:#ffe066;color:#a00;font-weight:700;border-radius:5px;padding:0 5px;font-size:13.5px;margin-left:2px}
+.t{color:#666;font-size:14px;padding:6px 14px 0}
+.red{margin-top:18px;border:3px solid #c00000;border-radius:14px;padding:10px 18px;background:#fff4f4;font-size:16.5px;line-height:1.7}
+.red b{color:#c00000}
+.out{margin-top:14px;display:flex;gap:12px;font-size:15px}
+.out div{flex:1;background:#eef3ff;border-radius:12px;padding:10px 14px;line-height:1.6}
+.foot{margin-top:12px;color:#777;font-size:13.5px}
+</style><div class="wrap">
+<h1>门店诊断数据包 · 标准流程总览</h1>
+<div class="sub">草案 v0.1（待 Suwa 确认）｜样板：怀化店 2026-11-04 诊断包 v4（66 项自检全过）｜写入执行纪律 WA05 · 5.10</div>
+<div class="top">
+<div class="trig">触发：「做 XX 店诊断包」</div>
+<div class="pre"><b>前置</b>：① 花名册核对门店全称／美团 ID／迷你橙 ID（无则记缺口，不编造）　② 总账号：惠美 → 惠美系 13 店；新罗 → 新罗印象各店<br>③ 登录 waimaie.meituan.com，换号先退出再登录；<span class="hm">滑块 Suwa 手动拖</span> <span class="hm">短信码停下</span>　④ 密码不进聊天、证件号不记</div>
+</div>
+<div class="row">
+<div class="ph"><h2>A 只读采集</h2><ul>
+<li>导出 E1–E10（财务/订单/流量/渠道/热销/评价/服务/商品全量）</li><li>推广/账户流水 30 天</li><li>页面读数：首页+门店违规、等级、经营、流量、商品管家<b>全部分页</b>、我的活动、待报名<b>全部分页</b>、推广、评价、资质（只记经营范围）、门店信息、配送编辑页<b>只看不存</b>、违规、站内信</li><li>放 /workspace/&lt;店&gt;_&lt;日期&gt;/</li></ul><div class="t">⏱ 约 15–20 分钟/店</div></div>
+<div class="arrow">➜</div>
+<div class="ph"><h2>B 成本与货盘</h2><ul>
+<li>成本价：先问小新 <span class="hm">→ Suwa</span></li><li>无成本 → 活动价标「待核成本」，可执行＝否</li><li>新品货盘：得库国贸店货盘（参考价，本店进价待核）</li><li>只建议改<b>活动价</b>，不动标价</li></ul></div>
+<div class="arrow">➜</div>
+<div class="ph"><h2>C 脚本构建</h2><ul>
+<li>门店 config + profile <span class="hm">文案人工改</span></li><li>build_store_pack.py：预检 → 导出核对（以表格为准）→ 推广流水核对</li><li>5.9 去重：真条码 → 品牌+品名+规格 → 相似度 85/70</li><li>执照只提醒；十三类/打假剔除</li><li>bento 看板 → 内部缺口包 + 加盟商包 → PDF/PNG/zip</li></ul><div class="t">⏱ 出包约 35 秒</div></div>
+<div class="arrow">➜</div>
+<div class="ph"><h2>D 66 项自检</h2><ul>
+<li>无他店残留、无占位符、离线 HTML、模板/主色/LOGO</li><li>关键数与表格一致</li><li>缺口包命名、缺口表八字段</li><li>加盟商包无纪律全文/条款号</li><li>新品 5 sheet、执照提醒完整</li><li>全部 PASS 才交付；FAIL 改脚本重跑</li></ul></div>
+<div class="arrow">➜</div>
+<div class="ph"><h2>E 归档与交付</h2><ul>
+<li>归档 knowledge/门店诊断包/&lt;店&gt;_&lt;日期&gt;/</li><li>审阅 PNG + xlsx + 两个 zip 发 Suwa</li><li>加盟商包 <span class="hm">Suwa 同意才外发</span></li><li>加盟商微信回复 → F 表登记</li><li>线上执行仍走双确认</li></ul></div>
+</div>
+<div class="out"><div><b>内部缺口包／完整包</b>：看板 HTML/PDF、补货清单、待执行确认_活动价清单、新品去重 xlsx、配送与天气、纪律副本、脚本与输入</div><div><b>加盟商经营建议包</b>：看板 HTML/PDF、一页纸、改动明细 xlsx（含确认栏）、新品推荐、请微信回复确认页</div><div><b>仍需人工</b>：验证码、成本/进价、迷你橙 ID 补录、每店文案解读、70–85 疑似人工确认、外发与线上双确认</div></div>
+<div class="red"><b>红线（WA04/WA05 铁律 2.1–2.3）</b>：美团后台只读　｜　报名、发券、保存、提交、下架 → <b>Suwa 双确认</b>，他人不能代确认　｜　只改活动价，不改标价　｜　下载专区对账单不提交　｜　遇滑块/短信码停下</div>
+<div class="foot">黄底＝人工节点。脚本：/workspace/diag_sop/scripts/（build_store_pack.py · newprod_dedup.py · check_exports.py · check_promo.py · profiles/ · configs/）</div>
+</div>
