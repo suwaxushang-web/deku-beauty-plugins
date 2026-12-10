@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>店铺诊断报告 - {{STORE_NAME}}</title>
+<style>
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;background:#f5f5f7;color:#111;margin:0;line-height:1.6}.wrap{max-width:1180px;margin:auto;padding:24px}h1{font-size:22px;margin:6px 0}h1 .mark{background:#C8F33D;padding:0 6px;border-radius:6px}h2{font-size:18px;margin:22px 0 10px}h3{font-size:13px;font-weight:600;color:#6e6e73;margin:12px 0 6px}.note{color:#6e6e73;font-size:13px;margin:2px 0}
+.sum{background:#fff;border:1px solid #e5e5ea;border-radius:18px;padding:14px 18px;margin:12px 0}.sum h3{margin:6px 0;font-size:15px;color:#111}.ov{width:100%;border-collapse:collapse;font-size:12px;background:#fff}.ov td,.ov th{border-bottom:1px solid #eee;padding:5px;text-align:left;vertical-align:top}.ov th{background:#f5f5f7}
+.bd-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}.bd{background:#fff;border:1px solid #e5e5ea;border-radius:18px;padding:14px}.bd[open]{grid-column:1/-1;border-color:#C8F33D;box-shadow:0 0 0 3px #C8F33D55}.bd summary{cursor:pointer;list-style:none;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.bd summary::-webkit-details-marker{display:none}.bn{font-weight:700;font-size:16px}.bc{font-size:34px;font-weight:800;background:#C8F33D;border-radius:12px;padding:0 10px}.bu{font-size:12px;color:#6e6e73}.bdx{overflow:auto;margin-top:10px}.pend{font-size:11px;color:#c62828}.warn{color:#c62828}
+.bd table{width:100%;border-collapse:collapse;font-size:12px;margin:8px 0}.bd td,.bd th{border-bottom:1px solid #eee;padding:5px;text-align:left;vertical-align:top}.bd th{background:#f5f5f7}
+.concl{background:#F3FCD6;border-radius:10px;padding:8px 12px;font-size:13px;margin-bottom:8px}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:8px}.metric{border-radius:12px;padding:10px 12px;background:#f5f5f7}.m-name{font-size:12px;color:#6e6e73}.m-value{font-size:20px;font-weight:700}.m-delta{font-size:12px;color:#6e6e73}.good{color:#3B6D11}.bad{color:#c62828}.flat{color:#6e6e73}
+ul{padding-left:20px;font-size:13px;margin:4px 0}li{margin:3px 0}.tag{display:inline-block;font-size:12px;border-radius:6px;padding:0 8px}.tag-high{background:#fff4f4;color:#c62828}.tag-mid{background:#FAEEDA;color:#854F0B}.tag-low{background:#EAF3DE;color:#3B6D11}.missing{color:#6e6e73;background:#f5f5f7;border-radius:8px;padding:8px 12px;font-size:13px}.source{font-size:12px;color:#6e6e73;margin-top:6px}
+.ft{margin-top:24px;font-size:12px;color:#6e6e73;line-height:1.7}.pledge{background:#C8F33D;color:#111;border-radius:12px;padding:10px 14px;font-size:13px;font-weight:700;margin-bottom:10px}.xlink{margin-top:10px;color:#111}.contact{margin-top:10px;font-size:13px}
+.pri{width:100%;border-collapse:collapse;font-size:13px;background:#fff;margin:8px 0}.pri td,.pri th{border-bottom:1px solid #eee;padding:8px 6px;text-align:left;vertical-align:top}.pri th{background:#F3FCD6;font-weight:600}.pri .no{display:inline-block;font-size:18px;font-weight:800;background:#C8F33D;border-radius:10px;padding:0 8px;min-width:1.4em;text-align:center}.rev{margin-top:12px;background:#f5f5f7;border-radius:10px;padding:10px 14px;font-size:12px;color:#333;line-height:1.7}
+@media (max-width:640px){.metrics{grid-template-columns:repeat(2,1fr)}.pri td,.pri th{font-size:12px}}
+</style>
+</head>
+<body><div class="wrap">
+<h1>{{STORE_NAME}} · <span class="mark">美妆闪购店铺诊断报告</span></h1>
+<p class="note">平台：{{PLATFORM}}　|　报告日期：{{REPORT_DATE}}　|　数据区间：{{DATA_RANGE}}</p>
+<p class="note">数据来源：{{DATA_SOURCES}}　|　诊断依据：平台公开规则 + 商家自行上传的数据（本地分析）</p>
+
+<!-- 首页：本周先做 3 件事 + 分板块总览（问题数/高优先级数须与下方各板块一致） -->
+<div class="sum">
+<h3>本周先做 3 件事</h3>
+<p class="note">影响只根据您本次上传的材料判断，不估算损失金额，也不承诺单量或收入变化。不足 3 条时，先完成已列出的事项即可。</p>
+<table class="pri">
+<tr><th>序号</th><th>关键发现</th><th>影响（依据上传证据）</th><th>建议：谁来做 / 在哪一步检查 / 怎样算做完</th></tr>
+<tr><td><span class="no">1</span></td><td>{{P1_FINDING}}</td><td>{{P1_IMPACT}}</td><td>{{P1_ACTION}}</td></tr>
+<tr><td><span class="no">2</span></td><td>{{P2_FINDING}}</td><td>{{P2_IMPACT}}</td><td>{{P2_ACTION}}</td></tr>
+<tr><td><span class="no">3</span></td><td>{{P3_FINDING}}</td><td>{{P3_IMPACT}}</td><td>{{P3_ACTION}}</td></tr>
+</table>
+{{PRIORITY_NOTE}}
+<h3>分板块总览</h3>
+<table class="ov">
+<tr><th>板块</th><th>问题数</th><th>高优先级数</th><th>前 3 条问题</th></tr>
+<tr><td>一、经营数据看板</td><td>{{S1_COUNT}}</td><td>{{S1_HIGH}}</td><td>{{S1_TOP3}}</td></tr>
+<tr><td>二、新品推荐</td><td>{{S2_COUNT}}</td><td>{{S2_HIGH}}</td><td>{{S2_TOP3}}</td></tr>
+<tr><td>三、滞销品</td><td>{{S3_COUNT}}</td><td>{{S3_HIGH}}</td><td>{{S3_TOP3}}</td></tr>
+<tr><td>四、活动优化诊断</td><td>{{S4_COUNT}}</td><td>{{S4_HIGH}}</td><td>{{S4_TOP3}}</td></tr>
+<tr><td>五、推广建议</td><td>{{S5_COUNT}}</td><td>{{S5_HIGH}}</td><td>{{S5_TOP3}}</td></tr>
+<tr><td>六、配送优化</td><td>{{S6_COUNT}}</td><td>{{S6_HIGH}}</td><td>{{S6_TOP3}}</td></tr>
+<tr><td>七、资质风险排查</td><td>{{S7_COUNT}}</td><td>{{S7_HIGH}}</td><td>{{S7_TOP3}}</td></tr>
+<tr><td>八、评论与售后</td><td>{{S8_COUNT}}</td><td>{{S8_HIGH}}</td><td>{{S8_TOP3}}</td></tr>
+</table>
+<p class="note">下方 8 个板块为详情，点开查看明细；完整清单见 Excel 明细。</p>
+</div>
+
+<h2>分板块诊断</h2>
+<div class="bd-grid">
+
+<details class="bd" open><summary><span class="bn">一、经营数据看板</span><span class="bc">{{S1_COUNT}}</span><span class="bu">项问题 · 点开看明细{{S1_BADGE}}</span></summary>
+<div class="bdx">
+<div class="metrics">
+<div class="metric"><div class="m-name">{{M1_NAME}}</div><div class="m-value">{{M1_VALUE}}</div><div class="m-delta">{{M1_DELTA}}</div></div>
+<div class="metric"><div class="m-name">{{M2_NAME}}</div><div class="m-value">{{M2_VALUE}}</div><div class="m-delta">{{M2_DELTA}}</div></div>
+<div class="metric"><div class="m-name">{{M3_NAME}}</div><div class="m-value">{{M3_VALUE}}</div><div class="m-delta">{{M3_DELTA}}</div></div>
+<div class="metric"><div class="m-name">{{M4_NAME}}</div><div class="m-value">{{M4_VALUE}}</div><div class="m-delta">{{M4_DELTA}}</div></div>
+<div class="metric"><div class="m-name">{{M5_NAME}}</div><div class="m-value">{{M5_VALUE}}</div><div class="m-delta">{{M5_DELTA}}</div></div>
+<div class="metric"><div class="m-name">{{M6_NAME}}</div><div class="m-value">{{M6_VALUE}}</div><div class="m-delta">{{M6_DELTA}}</div></div>
+</div>
+<div class="concl"><strong>结论：</strong>{{S1_SUMMARY}}</div>
+{{S1_BODY}}
+<h3>建议动作</h3>
+<ul>{{S1_ACTIONS}}</ul>
+</div></details>
+
+<details class="bd"><summary><span class="bn">二、新品推荐</span><span class="bc">{{S2_COUNT}}</span><span class="bu">项问题 · 点开看明细{{S2_BADGE}}</span></summary>
+<div class="bdx">
+<div class="concl"><strong>结论：</strong>{{S2_SUMMARY}}</div>
+{{S2_BODY}}
+</div></details>
+
+<details class="bd"><summary><span class="bn">三、滞销品</span><span class="bc">{{S3_COUNT}}</span><span class="bu">项问题 · 点开看明细{{S3_BADGE}}</span></summary>
+<div class="bdx">
+<div class="concl"><strong>结论：</strong>{{S3_SUMMARY}}</div>
+{{S3_BODY}}
+</div></details>
+
+<details class="bd"><summary><span class="bn">四、活动优化诊断</span><span class="bc">{{S4_COUNT}}</span><span class="bu">项问题 · 点开看明细{{S4_BADGE}}</span></summary>
+<div class="bdx">
+<div class="concl"><strong>结论：</strong>{{S4_SUMMARY}}</div>
+{{S4_BODY}}
+</div></details>
+
+<details class="bd"><summary><span class="bn">五、推广建议</span><span class="bc">{{S5_COUNT}}</span><span class="bu">项问题 · 点开看明细{{S5_BADGE}}</span></summary>
+<div class="bdx">
+<div class="concl"><strong>结论：</strong>{{S5_SUMMARY}}</div>
+{{S5_BODY}}
+</div></details>
+
+<details class="bd"><summary><span class="bn">六、配送优化</span><span class="bc">{{S6_COUNT}}</span><span class="bu">项问题 · 点开看明细{{S6_BADGE}}</span></summary>
+<div class="bdx">
+<div class="concl"><strong>结论：</strong>{{S6_SUMMARY}}</div>
+{{S6_BODY}}
+</div></details>
+
+<details class="bd"><summary><span class="bn">七、资质风险排查</span><span class="bc">{{S7_COUNT}}</span><span class="bu">项问题 · 点开看明细{{S7_BADGE}}</span></summary>
+<div class="bdx">
+<div class="concl"><strong>结论：</strong>{{S7_SUMMARY}}</div>
+{{S7_BODY}}
+<div class="source">本排查依据平台公开规则对商家提供的资料做提示，不替代资质核验。</div>
+</div></details>
+
+<details class="bd"><summary><span class="bn">八、评论与售后</span><span class="bc">{{S8_COUNT}}</span><span class="bu">项问题 · 点开看明细{{S8_BADGE}}</span></summary>
+<div class="bdx">
+<div class="concl"><strong>结论：</strong>{{S8_SUMMARY}}</div>
+{{S8_BODY}}
+</div></details>
+
+</div>
+
+<div class="ft">
+<div class="pledge">只建议，未改线上。本报告未对、也不会对您的店铺做任何线上操作，所有建议由您自行决定是否执行。</div>
+<p>免责声明：本报告由 AI 基于平台公开规则与商家提供的数据生成，仅供经营参考，不构成经营承诺、专业意见或对任何结果的保证；平台规则以平台官方最新公示为准，数据以商家上传材料为准，执行前请自行核实。</p>
+<p class="xlink">如需选品或补货建议，可以在 WorkBuddy 搜「得库美妆外卖选购推荐」。</p>
+<div class="rev">改完一周后同口径复盘：请保留本次修改日期和修改前的页面（标题、主图、规格、包装说明等），一周后对照顾客还在问什么、少装或规格类投诉有没有减少。只做前后对照观察，不把波动说成插件效果，也不承诺单量或收入变化。</div>
+<div class="contact">{{CONTACT_BLOCK}}</div>
+</div>
+
+</div></body>
+</html>

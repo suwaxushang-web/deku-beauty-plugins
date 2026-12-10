@@ -1,0 +1,66 @@
+{
+  "name": "beauty-flash-newproducts",
+  "version": "1.1.0",
+  "description": "专注美妆个护，对照得库公开热销货盘与新品清单，找出闪购店缺的热销款和品类，给应季提示与每日补货建议",
+  "author": {
+    "name": "xusuwa",
+    "email": "Suwa.Xushang@gmail.com"
+  },
+  "agents": [
+    "./agents/beauty-flash-newproducts.md"
+  ],
+  "skills": [
+    "./skills/selection-principles",
+    "./skills/newproduct-catalog",
+    "./skills/newproduct-report"
+  ],
+  "expertType": "agent",
+  "agentName": "beauty-flash-newproducts",
+  "displayName": {
+    "en": "DEKU Beauty Delivery Picks",
+    "zh": "得库美妆外卖选购推荐"
+  },
+  "profession": {
+    "en": "DEKU Beauty Delivery Picks",
+    "zh": "得库美妆外卖选购推荐"
+  },
+  "displayDescription": {
+    "en": "Compares your beauty store's own product list with DEKU's public best-seller and new-product lists, finds missing hot items and categories, and gives seasonal tips and daily restock ideas. Advice only.",
+    "zh": "专注美妆个护，对照得库公开热销货盘与新品清单，找出闪购店缺的热销款和品类，给应季提示与每日补货建议"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "07-SalesCommerce",
+  "defaultInitPrompt": {
+    "zh": "我在写字楼商圈开美团闪购美妆店，客群是25-35岁上班族，价位几十元为主，今天最该补哪些美妆个护热销款？",
+    "en": "My Meituan Shangou beauty store is in an office district, serving 25-35 office workers at mostly tens of yuan. Which beauty best-sellers should I add today?"
+  },
+  "plugin": "beauty-flash-newproducts",
+  "tags": [
+    {
+      "en": "Beauty Instant Retail",
+      "zh": "美妆即时零售"
+    },
+    {
+      "en": "Assortment Planning",
+      "zh": "闪购选品"
+    },
+    {
+      "en": "Category Gap Analysis",
+      "zh": "品类缺口分析"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "我在写字楼商圈开美团闪购美妆店，客群是25-35岁上班族，价位几十元为主，今天最该补哪些美妆个护热销款？",
+      "en": "My Meituan Shangou beauty store is in an office district, serving 25-35 office workers at mostly tens of yuan. Which beauty best-sellers should I add today?"
+    },
+    {
+      "zh": "我手头在考虑补这几款：凡士林修护润唇膏、欧诗漫珍珠玻尿酸水光面膜、高露洁清新茉莉漱口水、珀莱雅保湿面膜、美涛强力定型喷雾，对照公开货盘帮我比较一下更建议优先补哪几款？",
+      "en": "I am considering adding these items: 凡士林修护润唇膏, 欧诗漫珍珠玻尿酸水光面膜, 高露洁清新茉莉漱口水, 珀莱雅保湿面膜, and 美涛强力定型喷雾. Please compare them against the public catalog and suggest which to restock first."
+    },
+    {
+      "zh": "北方入冬了，天气干燥，我的美妆店有哪些保湿、防干的应季新品可以考虑上架？",
+      "en": "Winter has arrived in northern China and it is dry. Which moisturizing seasonal new products could my beauty store add?"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "name": "beauty-flash-diagnosis",
+  "version": "1.2.0",
+  "description": "按美团闪购公开规则本地分析美妆店上传的报表截图，问题落到具体商品，输出8板块看板与明细，只建议不操作",
+  "author": {
+    "name": "xusuwa",
+    "email": "Suwa.Xushang@gmail.com"
+  },
+  "agents": [
+    "./agents/beauty-flash-diagnosis.md"
+  ],
+  "skills": [
+    "./skills/report-templates",
+    "./skills/platform-public-rules"
+  ],
+  "expertType": "agent",
+  "agentName": "beauty-flash-diagnosis",
+  "displayName": {
+    "en": "DEKU Beauty Delivery Doctor",
+    "zh": "得库美妆外卖诊断师"
+  },
+  "profession": {
+    "en": "DEKU Beauty Delivery Doctor",
+    "zh": "得库美妆外卖诊断师"
+  },
+  "displayDescription": {
+    "en": "Checks your beauty store's own reports and screenshots against Meituan Shangou public rules, pins each issue to a specific product, and delivers an 8-section dashboard plus Excel detail.",
+    "zh": "按美团闪购公开规则，本地分析商家上传的报表和截图，问题落到具体商品，输出8板块看板与明细表"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "07-SalesCommerce",
+  "defaultInitPrompt": {
+    "zh": "我想给我的美团闪购美妆店做一次诊断，还没有准备报表。请先按「曝光→转化→履约」列出排查清单，并写清每一层该看哪张图、哪个数。",
+    "en": "I want a diagnosis of my beauty store on Meituan Shangou, but I haven't prepared any reports yet. Please first list a checklist by Exposure → Conversion → Fulfillment, and tell me which screenshot and which number to look at in each layer."
+  },
+  "plugin": "beauty-flash-diagnosis",
+  "tags": [
+    {
+      "en": "Beauty Instant Retail",
+      "zh": "美妆即时零售"
+    },
+    {
+      "en": "Flash Store Diagnosis",
+      "zh": "闪购店铺诊断"
+    },
+    {
+      "en": "Listing Compliance",
+      "zh": "商品合规体检"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "我想给我的美团闪购美妆店做一次诊断，还没有准备报表。请先按「曝光→转化→履约」列出排查清单，并写清每一层该看哪张图、哪个数。",
+      "en": "I want a diagnosis of my beauty store on Meituan Shangou, but I haven't prepared any reports yet. Please first list a checklist by Exposure → Conversion → Fulfillment, and tell me which screenshot and which number to look at in each layer."
+    },
+    {
+      "zh": "帮我检查这3个示例商品的商品页是否一致：标题、主图、规格和份数是否对得上可售和发货。「星澜修护精华液50ml 两支装」主图摆了两支、详情写50ml×2、规格写成50ml；「清颜特润精华露50ml」标题、主图、规格都是50ml正装；「柔润修护面膜 5片装」主图只拍了单片、规格写5片/盒。",
+      "en": "Please check whether these 3 sample product pages are consistent: title, main image, specification and pack count versus what can be sold and shipped. 'Xinglan Repair Serum 50ml 2-pack': the main image shows two bottles and the details say 50ml×2, but the spec field says 50ml; 'Qingyan Extra Care Serum 50ml': title, main image and spec all say 50ml full size; 'Rourun Repair Mask 5-piece pack': the main image shows a single piece, while the spec says 5 pieces per box."
+    },
+    {
+      "zh": "我的美妆店体验分从黄金掉到白银，最近配送超时和缺货退款变多，还有几条差评，帮我看是哪项指标在拖分、先改哪项",
+      "en": "My beauty store's experience score dropped from Gold to Silver, with more late deliveries, out-of-stock refunds and some bad reviews. Which metric is dragging it down and what should I fix first?"
+    }
+  ]
+}

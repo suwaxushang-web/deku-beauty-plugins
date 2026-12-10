@@ -1,0 +1,37 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{{STORE_NAME}} 选品建议 · 由 得库 DEKU 提供</title>
+<style>body{font-family:-apple-system,"PingFang SC",sans-serif;background:#f5f5f7;margin:0}.wrap{max-width:1180px;margin:auto;padding:24px}.note{color:#6e6e73;font-size:13px}.bd-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}.bd{background:#fff;border:1px solid #e5e5ea;border-radius:18px;padding:14px}.bd[open]{grid-column:1/-1;border-color:#C8F33D;box-shadow:0 0 0 3px #C8F33D55}.bd summary{cursor:pointer;list-style:none;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.bd summary::-webkit-details-marker{display:none}.bn{font-weight:700;font-size:16px}.bc{font-size:34px;font-weight:800;background:#C8F33D;border-radius:12px;padding:0 10px}.bu{font-size:12px;color:#6e6e73}.bdx{overflow:auto;margin-top:10px}.pend{font-size:11px;color:#c62828}.warn{color:#c62828}.bd table{width:100%;border-collapse:collapse;font-size:12px}.bd td,.bd th{border-bottom:1px solid #eee;padding:5px;text-align:left}.bd th{background:#f5f5f7}.vi{display:flex;align-items:center;gap:12px;margin-bottom:10px}.vi .dk{background:#111;color:#C8F33D;border-radius:12px;padding:6px 14px;display:inline-flex;font-weight:800;font-size:16px}.vi .x{color:#999}
+.sum{background:#fff;border:1px solid #e5e5ea;border-radius:18px;padding:14px 18px;margin:12px 0}.sum h3{margin:6px 0;font-size:15px}.ov{width:100%;border-collapse:collapse;font-size:12px;background:#fff}.ov td,.ov th{border-bottom:1px solid #eee;padding:5px;text-align:left}.ov th{background:#f5f5f7}.lic{border:2px solid #c62828;background:#fff4f4;border-radius:12px;padding:12px 16px;margin:12px 0}.lic b{color:#c62828;font-size:15px}h2{font-size:18px;margin:22px 0 10px}.ban{background:#111;color:#C8F33D;border-radius:12px;padding:10px 16px;margin:10px 0;font-weight:700;font-size:15px}.pos{width:100%;border-collapse:collapse;font-size:13px}.pos td,.pos th{border-bottom:1px solid #eee;padding:5px;text-align:left;vertical-align:top}.pos th{width:150px;color:#6e6e73;font-weight:600}.bdl{background:#fff4f4;border:1px solid #f5c2c2;color:#c62828;border-radius:10px;padding:6px 10px;font-size:12px;margin-top:10px}.sp{display:inline-block;margin-left:4px;font-size:11px;color:#8a5a00;background:#fff4d6;border:1px solid #f0d58a;border-radius:6px;padding:0 5px;white-space:nowrap}.ft{margin-top:24px;font-size:12px;color:#6e6e73;line-height:1.7}.deku{font-weight:700;color:#111}.contrast{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0}.contrast .col{background:#fff;border:1px solid #e5e5ea;border-radius:18px;padding:14px}.contrast h3{margin:0 0 8px;font-size:15px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.contrast .bc{font-size:28px;font-weight:800;background:#C8F33D;border-radius:12px;padding:0 8px}.contrast ul{margin:0;padding-left:18px;font-size:13px;line-height:1.6}.contrast .hint{font-size:12px;color:#6e6e73;margin-top:8px}@media(max-width:800px){.contrast{grid-template-columns:1fr}}</style></head>
+<body><div class="wrap">
+<div class="vi"><span class="dk">得库 DEKU</span><span class="x">×</span><b style="font-size:16px">{{STORE_NAME}}</b></div>
+<div class="ban">{{UPDATE_BANNER}}</div>
+<h1>选品建议 · 美妆个护热销与新品推荐</h1>
+<p class="note">{{TITLE_NOTE}}｜数据为快照：热销货盘 2026-11-15，新品清单 2026-11-05｜{{DAILY_NOTE}}｜<span class="deku">由 得库 DEKU 提供</span>｜<b style="color:#c62828">参考价以各店实际为准；未标价商品请以平台当前售价为准</b></p>
+<div class="sum"><h3>本店定位与推荐依据</h3>{{POSITIONING}}{{SUMMARY}}<p class="note">每日推荐款数上限按规模分档（展示默认值，可按本店调整，非平台规则）：小店 15 款；中店 20 款（默认档，未填信息时按此）；大店 30 款。补货、新品、热销明细与采购清单共用这一份，合计不超过上限。同一天再问，给的还是同一批；第二天按日期轮换到下一批。本次：{{SCALE}}。</p></div>
+{{COMPARE_SECTION}}
+<h2>货盘对照 · 已覆盖 / 仍缺 / 应季缺口</h2>
+<div class="sum">{{HOMEPAGE_CONTRAST}}
+<p class="note">如需看体验分、标题或规格是否合规，可在 WorkBuddy 搜「得库美妆外卖诊断师」。此处只对照公开货盘做选品建议，不承诺补货后的效果。</p></div>
+{{CONSISTENCY_SECTION}}
+<h2>货盘评分</h2>
+<div class="bd-grid">{{SCORE_SECTION}}</div>
+<h2>货盘诊断</h2>
+<div class="bd-grid">{{DIAG_SECTION}}</div>
+{{LICENSE_BOX}}
+<h2>今日需补货（本店在售但库存为 0）</h2>
+<div class="bd-grid">{{RESTOCK_SECTION}}</div>
+<h2>热销货盘 · 本店未上（按与本店定位相关的一级类目）</h2>
+<div class="bd-grid">{{HOT_SECTIONS}}</div>
+<h2>新品推荐（按品类）</h2>
+<div class="bd-grid">{{NEW_SECTIONS}}</div>
+<h2>按预算的采购清单</h2>
+<div class="bd-grid">{{BUDGET_SECTION}}</div>
+<h2>其他品类参考</h2>
+<div class="bd-grid">{{OTHER_SECTION}}</div>
+<div class="ft"><p class="deku">由 得库 DEKU 提供</p>
+<p><b>{{DAILY_NOTE}}</b></p>
+<p>数据为快照：热销货盘 2026-11-15，新品清单 2026-11-05（商品库每周更新）。推荐顺序按本店定位与得库公开目录字段确定，不代表销量排名。上架前请在本店后台再搜一次，确认确实未上。</p>
+<p>涉及可能需要额外资质的类目，上架前请确认执照/资质；未取得相应资质前不得上架销售。</p>
+<p><b>只建议，未改线上。</b>所有建议由您自行决定是否执行。</p>
+<p><b>免责声明：</b>本报告由 AI 基于得库公开商品清单与商家提供的信息生成，仅供选品参考，不构成经营承诺或对任何结果的保证；参考价仅供参考，以各店实际为准，未标价的商品请以平台当前售价为准；上架前请自行核实商品资质与平台要求。</p>
+<p>如需看体验分、标题或规格是否合规，可在 WorkBuddy 搜「得库美妆外卖诊断师」。</p></div>
+</div></body></html>
